@@ -1,0 +1,6 @@
+{
+  "name": "BẢO TÀNG ẢO – CHỦ QUYỀN BIỂN ĐẢO VIỆT NAM (Bản 02)",
+  "description": "Bảo tàng ảo 3D ba tầng trưng bày chủ đề Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
